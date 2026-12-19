@@ -14,11 +14,14 @@ import { Actions, Branch, Neuron, type Action, type NeuronNode } from './Neuron'
 import { Editor } from './Editor'
 import { type NeuronRecord, type Details } from './storage'
 import { fittedView, indexBranches, place } from './hierarchy'
+import type { Pick } from './Indawn'
+import { normalizeTitle } from './titles'
 import { SynapseEditor, Thread, useConnection } from './Synapses'
 import type { Synapse } from './storage'
 
 const nodeTypes = { neuron: Neuron }
 const Notebook = lazy(() => import('./Notebook'))
+const Indawn = lazy(() => import('./Indawn'))
 const MemoryPanel = lazy(() => import('./MemoryPanel').then(m=>({default:m.MemoryPanel})))
 const edgeTypes = { branch: Branch, synapse: Thread }
 function makeNode({ id, position, ...data }: NeuronRecord): NeuronNode {
@@ -41,6 +44,8 @@ export default function App({initial,session}: {initial:Snapshot; session?:Memor
   const failed = status.error
   const [action, edit] = useState<Action | null>(null)
   const [detailsId, setDetailsId] = useState<string>()
+  const [indawnId, setIndawnId] = useState<string>()
+  const indawnNode = nodes.find(n => n.id === indawnId)
   const detailsNode = nodes.find(n => n.id === detailsId)
   const locator = useLocator(nodes)
   const browsing = !!locator.panel
@@ -99,8 +104,9 @@ export default function App({initial,session}: {initial:Snapshot; session?:Memor
   const handler = useRef<React.ContextType<typeof Actions>>(noop)
   const dispatch = useMemo<React.ContextType<typeof Actions>>(()=>request=>handler.current(request),[])
   useLayoutEffect(()=>{ handler.current = request => {
-      if (!session || memory || connection.active || browsing) return
+      if (!session || memory || connection.active || browsing || indawnId) return
       if (request.kind === 'learning') return setDetailsId(request.id)
+      if (request.kind === 'indawn') return setIndawnId(request.id)
       if (request.kind === 'notebook') return openNotebook(request.id)
       if (request.kind !== 'toggle') return edit(request)
       setNodes(current => current.map(n => n.id === request.id ?
@@ -206,6 +212,43 @@ export default function App({initial,session}: {initial:Snapshot; session?:Memor
     }
   }
 
+  // Book titles already on a neuron or inside its level branches, compared loosely.
+  function shelf(id: string) {
+    const titles = new Set<string>()
+    const byParent = (parent: string) => nodes.filter(n => n.data.parentId === parent)
+    for (const child of byParent(id)) {
+      if (child.data.type === 'book') titles.add(normalizeTitle(child.data.name))
+      if (child.data.type === 'level') for (const book of byParent(child.id))
+        if (book.data.type === 'book') titles.add(normalizeTitle(book.data.name))
+    }
+    return titles
+  }
+  function addBooks(parentId: string, books: Pick[], level?: string) {
+    const parent = nodes.find(n => n.id === parentId)
+    if (!parent || !books.length) return
+    const existing = shelf(parentId)
+    let current: NeuronNode[] = nodes.map(n => ({ ...n, selected: false, data: n.id === parentId ? { ...n.data, collapsed: false } : n.data }))
+    let anchor: NeuronNode = parent
+    if (level) {
+      const reuse = current.find(n => n.data.parentId === parentId && n.data.type === 'level' && normalizeTitle(n.data.name) === normalizeTitle(level))
+      if (reuse) {
+        current = current.map(n => n === reuse ? { ...n, data: { ...n.data, collapsed: false } } : n)
+        anchor = reuse
+      } else {
+        const details: Details = { type: 'level', name: level }
+        anchor = makeNode({ id: crypto.randomUUID(), ...details, position: place(parent.position, current, details), parentId, collapsed: false })
+        current = [...current, anchor]
+      }
+    }
+    for (const book of books) {
+      if (existing.has(normalizeTitle(book.name))) continue
+      existing.add(normalizeTitle(book.name))
+      const details: Details = { type: 'book', name: book.name, author: book.author }
+      current = [...current, makeNode({ id: crypto.randomUUID(), ...details, position: place(anchor.position, current, details), parentId: anchor.id, collapsed: false })]
+    }
+    setNodes(current.map(n => n.id === parentId ? { ...n, selected: true } : n))
+  }
+
   function mode(next: 'select' | 'pan' | 'connect') {
     if (browsing) locator.show()
     setPan(next === 'pan')
@@ -236,7 +279,7 @@ export default function App({initial,session}: {initial:Snapshot; session?:Memor
   }
   return <main data-save={status.phase} className={locator.panel ?? (connection.active ? 'connect' : pan ? 'pan' : 'select')} {...connection.handlers}
     onKeyDownCapture={event => {
-      if (!session || memory || notebook || action || link || detailsNode || connection.active || browsing) return
+      if (!session || memory || notebook || action || link || detailsNode || indawnNode || connection.active || browsing) return
       const id = (event.target as HTMLElement).closest('.react-flow__node')?.getAttribute('data-id')
       if (id && (event.key === 'Enter' || event.key.toLowerCase() === 'l')) {
         event.preventDefault()
@@ -246,7 +289,7 @@ export default function App({initial,session}: {initial:Snapshot; session?:Memor
       }
     }}
     onKeyDown={event => {
-    if (!session || memory || browsing || detailsNode || notebook || action || link || event.target instanceof HTMLButtonElement) return
+    if (!session || memory || browsing || detailsNode || indawnNode || notebook || action || link || event.target instanceof HTMLButtonElement) return
     const focused = (event.target as HTMLElement).closest('.react-flow__node')
     const edge = (event.target as HTMLElement).closest('.react-flow__edge')
     if (connection.active || edge) {
@@ -286,7 +329,7 @@ export default function App({initial,session}: {initial:Snapshot; session?:Memor
       </ReactFlow>
     </Actions.Provider>
     <Wordmark/>
-    {session && !browsing && !connection.active && !notebook && !detailsNode &&
+    {session && !browsing && !connection.active && !notebook && !detailsNode && !indawnNode &&
       <LearningRhythm value={rhythm} change={setRhythm} names={names} jump={jumpToActivity} error={failed}
         editing={weekOpen} edit={setWeekOpen}/>}
     {!browsing && !!session && !nodes.length && <Seed add={add}/>}
@@ -314,7 +357,7 @@ export default function App({initial,session}: {initial:Snapshot; session?:Memor
       <MemoryPanel session={session} emergency={download} close={()=>setMemory(false)}/>
     </Suspense>}
     {session && import.meta.env.PROD && <Update session={session}
-      idle={!weekOpen && account===null && !memory && !notebook && !action && !link && !detailsNode && !browsing && !connection.active && !failed && !nodes.some(n=>n.dragging)}/>}
+      idle={!weekOpen && account===null && !memory && !notebook && !action && !link && !detailsNode && !indawnNode && !browsing && !connection.active && !failed && !nodes.some(n=>n.dragging)}/>}
     {session && !notebook && !memory && !detailsNode && !failed &&
       <span role="status" className="local-state" data-phase={status.phase}>{status.phase}</span>}
     {failed && session && !notebook && !memory && !detailsNode && <div role="alert" className="recovery">
@@ -326,6 +369,11 @@ export default function App({initial,session}: {initial:Snapshot; session?:Memor
       change={value => setNodes(current => current.map(n => n.id === detailsId ?
         { ...n, data: { ...n.data, ...value } } : n))}
       close={() => { setDetailsId(undefined); closeEditor(detailsNode.id) }}/>}
+    {indawnNode && <Suspense fallback={<span role="status">Opening In Dawn…</span>}>
+      <Indawn name={indawnNode.data.name} has={(() => { const titles = shelf(indawnNode.id); return (title: string) => titles.has(normalizeTitle(title)) })()}
+        add={(books, level) => addBooks(indawnNode.id, books, level)}
+        close={() => { setIndawnId(undefined); closeEditor(indawnNode.id) }}/>
+    </Suspense>}
     {action && <Editor busy={deleting} error={operation} kind={action.kind} data={target?.data} count={subtree.size}
       entries={entries?.filter(e => removed(e.nodeId)).length ?? 0}
       connections={links.filter(attached).length} close={() => { if (!deleting) {setOperation(''); closeEditor()} }} commit={commit}/>}

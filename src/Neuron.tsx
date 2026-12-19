@@ -6,7 +6,7 @@ import { StateMark } from './Learning'
 
 export type NeuronNode = Node<Omit<NeuronRecord, 'id' | 'position'> & { hasChildren?: boolean }, 'neuron'>
 export type Action = { kind: 'add' | 'rename' | 'delete'; id?: string }
-export const Actions = createContext<(action: Action | { kind: 'toggle'; id: string } | { kind: 'notebook'; id: string } | { kind: 'learning'; id: string }) => void>(() => {})
+export const Actions = createContext<(action: Action | { kind: 'toggle'; id: string } | { kind: 'notebook'; id: string } | { kind: 'learning'; id: string } | { kind: 'indawn'; id: string }) => void>(() => {})
 
 export function Branch({ sourceX: x, sourceY: y, targetX: tx, targetY: ty }: EdgeProps) {
   const dx = tx - x, dy = ty - y
@@ -73,6 +73,7 @@ export function Neuron({ id, data, selected }: NodeProps<NeuronNode>) {
       <KeepVisible id={id}/>
       <Control icon="Open notebook" onClick={open}/>
       <Control icon="Learning details" onClick={() => act({kind:'learning', id})}/>
+      <Control icon="Books from In Dawn" label="Books from In Dawn · كتب من الفجر" onClick={() => act({kind:'indawn', id})}/>
       <Control icon="Rename" onClick={rename}/>
       <Control icon="Delete" onClick={() => act({ kind: 'delete', id })}/>
       {data.hasChildren && <Control icon={data.collapsed ? 'Expand branch' : 'Collapse branch'}

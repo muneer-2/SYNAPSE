@@ -1,0 +1,47 @@
+.indawn { width: min(560px,94vw); max-height: 92dvh; padding: 20px 22px 14px; display: flex; flex-direction: column; background: #131616 }
+.indawn:not([open]) { display: none }
+.indawn header { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 14px }
+.indawn h2 { margin: 0; font-size: 20px; line-height: 1.4 }
+.indawn h2 small { display: block; font-size: 14px; font-weight: 400; color: #b9bdb8; margin-top: 2px; overflow-wrap: anywhere }
+.indawn .indawn-close { width: 44px; height: 44px; font-size: 26px; flex: none }
+.indawn .indawn-close:hover { background: #2c3030 }
+.indawn input[type=search] { flex: none }
+.indawn-body { overflow: auto; overscroll-behavior: contain; margin: 12px -8px 0; padding: 0 8px; flex: 1; min-height: 120px }
+.indawn h3 { font-size: 15px; font-weight: 500; color: #c9cdc6; margin: 16px 0 8px }
+.indawn .indawn-title { font-size: 19px; color: #eeeee7; margin: 6px 0 4px }
+.indawn-description, .indawn-empty { color: #b8bfba; font-size: 14px; line-height: 1.6; margin: 10px 0 }
+.indawn nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px; flex-wrap: wrap }
+.indawn nav button { border-radius: 12px; padding: 0 10px; min-height: 40px; font-size: 14px; color: #c9cdc6 }
+.indawn nav button:hover { background: #242926 }
+.indawn a { color: #e2bd9f; font-size: 14px }
+.indawn ul { list-style: none; margin: 0; padding: 0 }
+.indawn-sciences { display: grid; gap: 6px }
+.indawn-sciences button {
+  width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  border-radius: 12px; padding: 10px 12px; min-height: 48px; background: #1b1e1e; border: 1px solid #2c302f; text-align: start;
+}
+.indawn-sciences button:hover:not(:disabled) { background: #242926; border-color: #4a4f4c }
+.indawn-sciences button:disabled { opacity: .5; cursor: default }
+.indawn-sciences small { color: #aab0ab; font-size: 13px; flex: none }
+.indawn-level { display: flex; align-items: center; justify-content: space-between; gap: 10px; border-top: 1px solid #303532; margin-top: 14px; padding-top: 8px }
+.indawn-level h3 { margin: 0 }
+.indawn-level button { border-radius: 12px; padding: 0 12px; min-height: 40px; font-size: 14px; color: #e2bd9f; background: #25211f; flex: none }
+.indawn-level button:disabled { color: #a9cdb3; background: transparent; cursor: default }
+.indawn-books li { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 10px 0; border-bottom: 1px solid #222625 }
+.indawn-books li:last-child { border-bottom: none }
+.indawn-books li > div:first-child { display: grid; gap: 2px; min-width: 0; overflow-wrap: anywhere }
+.indawn-books strong { font-weight: 500; font-size: 16px; line-height: 1.45 }
+.indawn-books span { color: #b9bdb7; font-size: 14px }
+.indawn-books .original { color: #8f958f; font-size: 13px }
+.indawn-books p { color: #a7aea9; font-size: 13px; line-height: 1.6; margin: 4px 0 0 }
+.indawn-books small { color: #d9c477; font-size: 12px; margin-top: 2px }
+.indawn-row-actions { display: grid; justify-items: center; gap: 4px; flex: none }
+.indawn-row-actions button { border-radius: 12px; min-width: 76px; min-height: 40px; padding: 0 12px; font-size: 14px }
+.indawn-row-actions button:disabled { color: #a9cdb3; cursor: default }
+.indawn-row-actions a { font-size: 12px; padding: 4px }
+.indawn footer { margin-top: 10px; justify-content: flex-start; font-size: 12px; color: #9fa59f; border-top: 1px solid #262a29; padding-top: 10px }
+.indawn footer a { font-size: 12px }
+@media(max-width: 600px) {
+  .indawn { padding: 16px 14px 10px }
+  .indawn-books li { gap: 8px }
+}

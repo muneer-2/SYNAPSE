@@ -1,0 +1,934 @@
+{
+ "source": "https://indawn.org",
+ "generatedAt": "2026-12-16T11:13:12.510Z",
+ "sciences": [
+  {
+   "slug": "logic",
+   "category": "thinking-sciences",
+   "categoryName": {
+    "ar": "علوم التفكير",
+    "en": "Thinking Sciences"
+   },
+   "name": {
+    "ar": "المنطق",
+    "en": "Logic"
+   },
+   "description": {
+    "ar": "دراسة مبادئ التفكير الصحيح والاستدلال السليم، المستخدمة للتمييز بين الحجج السليمة والحجج المغلوطة.",
+    "en": "The study of the principles of correct reasoning and valid inference, used to distinguish sound arguments from fallacious ones."
+   },
+   "levels": [
+    {
+     "name": {
+      "ar": "المستوى الأول",
+      "en": "Level 1"
+     },
+     "books": [
+      {
+       "id": "ia_rulebookforargum0000west_l0n8",
+       "title": "A rulebook for arguments",
+       "author": "Anthony Weston",
+       "note": {
+        "ar": "دليل مختصر ويسير لأساسيات صياغة الحجج البسيطة، وكيفية تقديمها وعرضها بوضوح في الكتابة والخطاب اليومي.",
+        "en": "A brief and easy guide to the basics of crafting simple arguments, and how to present and communicate them clearly in everyday writing and speech."
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ar": "المستوى الثاني",
+      "en": "Level 2"
+     },
+     "books": [
+      {
+       "id": "ia_conciseintroduct0010hurl_a5e5",
+       "title": "A concise introduction to logic",
+       "author": "Patrick J. Hurley",
+       "note": {
+        "ar": "المرجع الأوسع انتشاراً لتعلم المنطق الصوري وغير الصوري، يغطي المنطق الرمزي الحديث، القضايا، القياس، ونظرية المغالطات بأمثلة وفيرة.",
+        "en": "The most widely used reference for learning formal and informal logic, it covers modern symbolic logic, propositions, syllogisms, and fallacy theory with abundant examples."
+       }
+      },
+      {
+       "id": "gr_31670563",
+       "title": "المنطق",
+       "author": "محمد رضا المظفر",
+       "note": {
+        "ar": "كتاب تعليمي في المنطق الأرسطي، يشرح التصورات والتصديقات والحد والقضايا والقياس والصناعات الخمس بأسلوب واضح.",
+        "en": "A clear instructional textbook on Aristotelian logic by Muhammad Rida al-Muzaffar, covering concepts, judgments, definition, propositions, syllogism, and the five arts of reasoning."
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ar": "المستوى الثالث",
+      "en": "Level 3"
+     },
+     "books": [
+      {
+       "id": "gr_29249637",
+       "title": "الاستقراء والمنهج العلمي",
+       "author": "محمود زيدان",
+       "note": {
+        "ar": "دراسة فلسفية في الاستقراء ودوره في المنهج العلمي، تعرض مشكلة الاستقراء عند هيوم، وطرق الاستقراء عند بيكون وميل، وكيف تُبنى الفروض والقوانين العلمية وتُختبر.",
+        "en": "A philosophical study of induction and its role in scientific method, covering Hume’s problem of induction, the inductive methods of Bacon and Mill, and how scientific hypotheses and laws are formed and tested."
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ar": "المستوى الرابع",
+      "en": "Level 4"
+     },
+     "books": [
+      {
+       "id": "ol_OL18421383W",
+       "title": "The uses of argument",
+       "author": "Stephen Edelston Toulmin",
+       "note": {
+        "ar": "ينتقد النموذج المنطقي الصوري للحجة، ويقدّم نموذج توﻟمين (الدعوى، والمعطيات، والضمان، والسند، والتحفظ، والاعتراض) لتحليل الحجج كما تُستخدم في مجالات الحياة الفعلية.",
+        "en": "Challenges the formal-logic model of argument and introduces the Toulmin model (claim, data, warrant, backing, qualifier, rebuttal) for analysing how arguments work in real-life fields."
+       }
+      },
+      {
+       "id": "ol_OL14852718W",
+       "title": "Informal logic",
+       "author": "Douglas N. Walton",
+       "note": {
+        "ar": "دراسة الحجاج الواقعي والنقاش النقدي، مع تفصيل واسع لطبيعة الحجج اليومية وكيفية تقييمها في سياقات الحوار المختلفة.",
+        "en": "The study of real-world argumentation and critical discussion, with extensive detail on the nature of everyday arguments and how they are evaluated in various dialogical contexts."
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ar": "المستوي الخامس",
+      "en": "Level 5"
+     },
+     "books": [
+      {
+       "id": "gr_13422231",
+       "title": "معيار العلم في فن المنطق",
+       "author": "Abu Hamid al-Ghazali",
+       "note": {
+        "ar": "يعرض المنطق الأرسطي (التصورات والقضايا والقياس) بأمثلة مألوفة في العلوم الإسلامية، بوصفه ميزانًا تُقاس به صحة العلوم.",
+        "en": "Presents Aristotelian logic (concepts, propositions, syllogism) with examples drawn from Islamic sciences, as a standard for measuring the soundness of knowledge."
+       }
+      },
+      {
+       "id": "gr_11512292",
+       "title": "الرد على المنطقيين",
+       "author": "Ibn Taymiyyah",
+       "note": {
+        "ar": "نقد للمنطق اليوناني، يرى فيه أن الحدّ والقياس الأرسطيَّين ليسا شرطًا للوصول إلى العلم، ويدافع عن الفطرة والاستدلال الصحيح بدونهما.",
+        "en": "A critique of Greek logic arguing that Aristotelian definition and syllogism are not necessary for attaining knowledge, and defending natural intuition and sound reasoning without them."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "psychology",
+   "category": "humanities",
+   "categoryName": {
+    "ar": "العلوم الإنسانية",
+    "en": "Humanities"
+   },
+   "name": {
+    "ar": "علم النفس",
+    "en": "Psychology"
+   },
+   "description": {
+    "ar": "دراسة السلوك والعمليات العقلية للإنسان، كالإدراك والتفكير والانفعال والدافعية، بهدف فهمها وتفسيرها والتنبؤ بها وتحسينها.",
+    "en": "The scientific study of human behavior and mental processes, such as perception, thinking, emotion, and motivation, aiming to understand, explain, predict, and improve them."
+   },
+   "levels": []
+  },
+  {
+   "slug": "an-attempt-to-study-history",
+   "category": "past-attempts",
+   "categoryName": {
+    "ar": "محاولات سابقة",
+    "en": "Past attempts"
+   },
+   "name": {
+    "ar": "محاولة لدراسة التاريخ",
+    "en": "An attempt to study History"
+   },
+   "description": {
+    "ar": "",
+    "en": ""
+   },
+   "levels": [
+    {
+     "name": {
+      "ar": "المنهج",
+      "en": "Curriculum"
+     },
+     "books": [
+      {
+       "id": "gr_2312486",
+       "title": "مقدمة ابن خلدون",
+       "author": "Ibn Khaldun"
+      },
+      {
+       "id": "gr_9051",
+       "title": "The Historian's Craft",
+       "author": "Marc Bloch"
+      },
+      {
+       "id": "gr_357199",
+       "title": "Silencing the Past",
+       "author": "Michel-Rolph Trouillot"
+      },
+      {
+       "id": "gr_28789711",
+       "title": "SPQR",
+       "author": "Mary Beard"
+      },
+      {
+       "id": "gr_182660",
+       "title": "From Cyrus to Alexander",
+       "author": "Pierre Briant"
+      },
+      {
+       "id": "gr_29563694",
+       "title": "Medieval Europe",
+       "author": "Chris Wickham"
+      },
+      {
+       "id": "gr_171586",
+       "title": "The Venture of Islam, Vol 1",
+       "author": "Marshall G.S. Hodgson"
+      },
+      {
+       "id": "gr_1427559",
+       "title": "The Venture of Islam, Vol 2",
+       "author": "Marshall G.S. Hodgson"
+      },
+      {
+       "id": "gr_345569",
+       "title": "The Venture of Islam, Vol 3",
+       "author": "Marshall G.S. Hodgson"
+      },
+      {
+       "id": "gr_36978796",
+       "title": "The Mongol Empire",
+       "author": "Timothy May"
+      },
+      {
+       "id": "gr_456267",
+       "title": "Tamerlane",
+       "author": "Justin Marozzi"
+      },
+      {
+       "id": "gr_1420702",
+       "title": "Osman's Dream",
+       "author": "Caroline Finkel"
+      },
+      {
+       "id": "gr_22318826",
+       "title": "The Mediterranean and the Mediterranean World in the Age of Philip Ii Vol. 1",
+       "author": "Fernand Braudel"
+      },
+      {
+       "id": "ia_isbn_000211549",
+       "title": "The Mediterranean and the Mediterranean world in the age of Philip II. Vol. 2",
+       "author": "Fernand Braudel"
+      },
+      {
+       "id": "gr_171369",
+       "title": "Before European Hegemony",
+       "author": "Janet L. Abu-Lughod"
+      },
+      {
+       "id": "gr_983034",
+       "title": "Ecological Imperialism",
+       "author": "Alfred W. Crosby"
+      },
+      {
+       "id": "gr_477",
+       "title": "The Collapse of Complex Societies",
+       "author": "Joseph A. Tainter"
+      },
+      {
+       "id": "gr_12158480",
+       "title": "Why Nations Fail",
+       "author": "Daron Acemoğlu"
+      },
+      {
+       "id": "gr_550840",
+       "title": "The Age of Revolution, 1789–1848",
+       "author": "Eric J. Hobsbawm"
+      },
+      {
+       "id": "gr_820506",
+       "title": "The Birth of the Modern World, 1780-1914",
+       "author": "C.A. Bayly"
+      },
+      {
+       "id": "gr_69835",
+       "title": "Avengers of the New World",
+       "author": "Laurent Dubois"
+      },
+      {
+       "id": "ia_coercioncapitale0000till",
+       "title": "Coercion, capital, and European states, AD 990-1992",
+       "author": "Charles Tilly"
+      },
+      {
+       "id": "gr_199002",
+       "title": "The Great Divergence",
+       "author": "Kenneth Pomeranz"
+      },
+      {
+       "id": "gr_952879",
+       "title": "A People's Tragedy",
+       "author": "Orlando Figes"
+      },
+      {
+       "id": "gr_947848",
+       "title": "The Making of the English Working Class",
+       "author": "E.P. Thompson"
+      },
+      {
+       "id": "gr_399136",
+       "title": "Imagined Communities",
+       "author": "Benedict Anderson"
+      },
+      {
+       "id": "gr_1008155",
+       "title": "Provincializing Europe",
+       "author": "Dipesh Chakrabarty"
+      },
+      {
+       "id": "gr_178794",
+       "title": "China",
+       "author": "John King Fairbank"
+      },
+      {
+       "id": "gr_1375880",
+       "title": "The Contemporary History of Latin America",
+       "author": "Tulio Halperin Donghi"
+      },
+      {
+       "id": "gr_190609",
+       "title": "A Nation Among Nations",
+       "author": "Thomas Bender"
+      },
+      {
+       "id": "gr_80369",
+       "title": "Discipline and Punish",
+       "author": "Michel Foucault"
+      },
+      {
+       "id": "gr_308060",
+       "title": "The Age of Extremes, 1914-1991",
+       "author": "Eric J. Hobsbawm"
+      },
+      {
+       "id": "gr_6572270",
+       "title": "Bloodlands",
+       "author": "Timothy Snyder"
+      },
+      {
+       "id": "gr_647492",
+       "title": "Ordinary Men",
+       "author": "Christopher R. Browning"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "epistemology",
+   "category": "thinking-sciences",
+   "categoryName": {
+    "ar": "علوم التفكير",
+    "en": "Thinking Sciences"
+   },
+   "name": {
+    "ar": "نظرية المعرفة",
+    "en": "Epistemology"
+   },
+   "description": {
+    "ar": "فرع من الفلسفة يبحث في طبيعة المعرفة ومصادرها وحدودها، وكيف نميّز المعرفة اليقينية من مجرد الظن أو الاعتقاد.",
+    "en": "The branch of philosophy that studies the nature, sources, and limits of knowledge, and how knowledge differs from mere belief or opinion."
+   },
+   "levels": []
+  },
+  {
+   "slug": "sociology",
+   "category": "humanities",
+   "categoryName": {
+    "ar": "العلوم الإنسانية",
+    "en": "Humanities"
+   },
+   "name": {
+    "ar": "علم الاجتماع",
+    "en": "Sociology"
+   },
+   "description": {
+    "ar": "العلم الذي يدرس المجتمع والعلاقات الاجتماعية والظواهر الجماعية، كالأسرة والطبقات والمؤسسات والتغير الاجتماعي، بهدف فهم بنية المجتمع وتفسير سلوك الأفراد داخله.",
+    "en": "The scientific study of society and social relationships, including families, classes, institutions, and social change, aiming to understand how societies are structured and how they shape individual behavior."
+   },
+   "levels": []
+  },
+  {
+   "slug": "an-attempt-to-study-psychology",
+   "category": "past-attempts",
+   "categoryName": {
+    "ar": "محاولات سابقة",
+    "en": "Past attempts"
+   },
+   "name": {
+    "ar": "محاولة لدراسة علم النفس",
+    "en": "An attempt to study Psychology"
+   },
+   "description": {
+    "ar": "",
+    "en": ""
+   },
+   "levels": [
+    {
+     "name": {
+      "ar": "المنهج",
+      "en": "Curriculum"
+     },
+     "books": [
+      {
+       "id": "gr_6896497",
+       "title": "Atkinson & Hilgard's Introduction to Psychology",
+       "author": "Susan Nolen-Hoeksema"
+      },
+      {
+       "id": "gr_47231",
+       "title": "A History of Modern Psychology",
+       "author": "Duane P. Schultz"
+      },
+      {
+       "id": "gr_4679463",
+       "title": "Research Methods In Psychology",
+       "author": "John J. Shaughnessy"
+      },
+      {
+       "id": "gr_966298",
+       "title": "Psychological Testing",
+       "author": "Robert M. Kaplan"
+      },
+      {
+       "id": "gr_525169",
+       "title": "Biological Psychology",
+       "author": "James W. Kalat"
+      },
+      {
+       "id": "gr_826396",
+       "title": "Principles of Neural Science",
+       "author": "Eric R. Kandel"
+      },
+      {
+       "id": "gr_170016",
+       "title": "Cognitive Neuroscience",
+       "author": "Michael S. Gazzaniga"
+      },
+      {
+       "id": "gr_917192",
+       "title": "Evolutionary Psychology",
+       "author": "David M. Buss"
+      },
+      {
+       "id": "gr_17834511",
+       "title": "Animal Cognition",
+       "author": "Clive D.L. Wynne"
+      },
+      {
+       "id": "gr_720565",
+       "title": "Sensation and Perception",
+       "author": "E. Bruce Goldstein"
+      },
+      {
+       "id": "gr_1333897",
+       "title": "Cognitive Psychology",
+       "author": "Michael W. Eysenck"
+      },
+      {
+       "id": "gr_11468377",
+       "title": "Thinking, Fast and Slow",
+       "author": "Daniel Kahneman"
+      },
+      {
+       "id": "gr_173932",
+       "title": "Rational Choice in an Uncertain World",
+       "author": "Reid Hastie"
+      },
+      {
+       "id": "gr_2543745",
+       "title": "The Principles of Learning and Behavior",
+       "author": "Michael P. Domjan"
+      },
+      {
+       "id": "ol_OL2690234W",
+       "title": "Memory",
+       "author": "Alan D. Baddeley، Michael W. Eysenck، Michael C. Anderson"
+      },
+      {
+       "id": "gr_683538",
+       "title": "Understanding Motivation and Emotion",
+       "author": "Johnmarshall Reeve"
+      },
+      {
+       "id": "gr_388236",
+       "title": "Handbook of Emotions",
+       "author": "Michael Lewis"
+      },
+      {
+       "id": "gr_510318",
+       "title": "Development Through the Lifespan",
+       "author": "Laura E. Berk"
+      },
+      {
+       "id": "gr_4637217",
+       "title": "Handbook of Moral Development",
+       "author": "Melanie Killen"
+      },
+      {
+       "id": "gr_788126",
+       "title": "Handbook of Attachment",
+       "author": "Jude Cassidy"
+      },
+      {
+       "id": "gr_488715",
+       "title": "Personality Psychology",
+       "author": "Randy J. Larsen"
+      },
+      {
+       "id": "gr_10661687",
+       "title": "The Cambridge Handbook of Intelligence",
+       "author": "Robert J. Sternberg"
+      },
+      {
+       "id": "gr_254501",
+       "title": "Consciousness",
+       "author": "Susan Blackmore"
+      },
+      {
+       "id": "gr_813608",
+       "title": "Philosophy of Psychology",
+       "author": "José Luis Bermúdez"
+      },
+      {
+       "id": "gr_3010972",
+       "title": "The Psychology of Language",
+       "author": "Trevor A. Harley"
+      },
+      {
+       "id": "gr_740224",
+       "title": "Social Psychology",
+       "author": "David G. Myers"
+      },
+      {
+       "id": "gr_112896",
+       "title": "Culture and Psychology",
+       "author": "David Matsumoto"
+      },
+      {
+       "id": "gr_19978289",
+       "title": "On The Nature of Prejudice",
+       "author": "John F. Dovidio"
+      },
+      {
+       "id": "gr_28813",
+       "title": "Abnormal Psychology",
+       "author": "David H. Barlow"
+      },
+      {
+       "id": "gr_12021276",
+       "title": "Cognitive Behavior Therapy",
+       "author": "Judith S. Beck"
+      },
+      {
+       "id": "gr_37508798",
+       "title": "Current Psychotherapies",
+       "author": "Danny Wedding"
+      },
+      {
+       "id": "gr_542700",
+       "title": "Trauma and Recovery",
+       "author": "Judith Lewis Herman"
+      },
+      {
+       "id": "gr_339370",
+       "title": "Addiction and Change",
+       "author": "Carlo C. DiClemente"
+      },
+      {
+       "id": "gr_89513",
+       "title": "Family Therapy",
+       "author": "Herbert Goldenberg"
+      },
+      {
+       "id": "gr_28812",
+       "title": "Educational Psychology",
+       "author": "Robert E. Slavin"
+      },
+      {
+       "id": "gr_789149",
+       "title": "Industrial and Organizational Psychology",
+       "author": "Paul E. Spector"
+      },
+      {
+       "id": "gr_3564695",
+       "title": "Foundations of Sport and Exercise Psychology",
+       "author": "Robert S. Weinberg"
+      },
+      {
+       "id": "ol_OL21372412W",
+       "title": "Health Psychology : Biopsychosocial Interactions, Ninth Edition",
+       "author": "Edward P. Sarafino، Timothy W. Smith"
+      },
+      {
+       "id": "gr_52590049",
+       "title": "Community Psychology",
+       "author": "Bret Kloos"
+      },
+      {
+       "id": "gr_13720815",
+       "title": "Environmental Psychology",
+       "author": "Linda Steg"
+      },
+      {
+       "id": "gr_12350380",
+       "title": "Introduction to Forensic Psychology",
+       "author": "Curt R. Bartol"
+      },
+      {
+       "id": "gr_53273371",
+       "title": "Introduction to Political Psychology",
+       "author": "Martha L Cottam"
+      },
+      {
+       "id": "gr_4659170",
+       "title": "Cyberpsychology",
+       "author": "Kent L. Norman"
+      },
+      {
+       "id": "gr_125423521",
+       "title": "Positive Psychology",
+       "author": "C. R. Snyder"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "research-methodology",
+   "category": "thinking-sciences",
+   "categoryName": {
+    "ar": "علوم التفكير",
+    "en": "Thinking Sciences"
+   },
+   "name": {
+    "ar": "مناهج البحث",
+    "en": "Research Methodology"
+   },
+   "description": {
+    "ar": "الإجراءات والتقنيات المنهجية التي يستخدمها الباحثون لجمع البيانات وتحليلها من أجل الوصول إلى نتائج موثوقة وتوليد معرفة جديدة حول ظاهرة أو مشكلة ما.",
+    "en": "The systematic procedures and techniques researchers use to collect and analyze data in order to reach reliable findings and generate new knowledge about a phenomenon or problem."
+   },
+   "levels": []
+  },
+  {
+   "slug": "history",
+   "category": "humanities",
+   "categoryName": {
+    "ar": "العلوم الإنسانية",
+    "en": "Humanities"
+   },
+   "name": {
+    "ar": "التاريخ",
+    "en": "History"
+   },
+   "description": {
+    "ar": "دراسة أحداث الماضي وتطور المجتمعات الإنسانية عبر الزمن، اعتمادًا على الوثائق والشواهد، بهدف فهم الحاضر واستخلاص العِبر.",
+    "en": "The study of past events and the development of human societies over time, based on documents and evidence, aiming to understand the present and draw lessons from the past."
+   },
+   "levels": []
+  },
+  {
+   "slug": "theoretical-analysis",
+   "category": "thinking-sciences",
+   "categoryName": {
+    "ar": "علوم التفكير",
+    "en": "Thinking Sciences"
+   },
+   "name": {
+    "ar": "التحليل النظري",
+    "en": "Theoretical Analysis"
+   },
+   "description": {
+    "ar": "دراسة الظواهر عبر نماذج مفاهيمية، أبرزها: نظرية النظم (الظاهرة كأجزاء مترابطة تتفاعل مع بيئتها)، ونظرية القرار (اختيار أفضل البدائل)، ونظرية الألعاب (التفاعل الاستراتيجي بين أطراف يتأثر قرار كل منها بالآخر).",
+    "en": "The study phenomena through conceptual models, chiefly: systems theory (interrelated parts interacting with their environment), decision theory (choosing the best alternative), and game theory (strategic interaction where each party’s choice depends on the others’)."
+   },
+   "levels": []
+  },
+  {
+   "slug": "political-science",
+   "category": "humanities",
+   "categoryName": {
+    "ar": "العلوم الإنسانية",
+    "en": "Humanities"
+   },
+   "name": {
+    "ar": "العلوم السياسية",
+    "en": "Political Science"
+   },
+   "description": {
+    "ar": "دراسة السلطة والدولة ونظم الحكم والسياسات العامة والعلاقات الدولية، بهدف فهم كيفية توزيع القوة واتخاذ القرارات وإدارة الشأن العام.",
+    "en": "The study of power, the state, systems of government, public policy, and international relations, aiming to understand how power is distributed, decisions are made, and public affairs are managed."
+   },
+   "levels": []
+  },
+  {
+   "slug": "philosophy",
+   "category": "thinking-sciences",
+   "categoryName": {
+    "ar": "علوم التفكير",
+    "en": "Thinking Sciences"
+   },
+   "name": {
+    "ar": "الفلسفة",
+    "en": "Philosophy"
+   },
+   "description": {
+    "ar": "البحث العقلي في الأسئلة الكبرى حول الوجود والمعرفة والقيم والإنسان، بهدف الفهم النقدي لا مجرد التسليم بالمعتقدات.",
+    "en": "The rational inquiry into fundamental questions about existence, knowledge, values, and human life, aiming at critical understanding rather than simply accepting beliefs."
+   },
+   "levels": []
+  },
+  {
+   "slug": "political-geography",
+   "category": "humanities",
+   "categoryName": {
+    "ar": "العلوم الإنسانية",
+    "en": "Humanities"
+   },
+   "name": {
+    "ar": "الجغرافيا السياسية",
+    "en": "Political geography"
+   },
+   "description": {
+    "ar": "دراسة العلاقة بين الجغرافيا والقوة، وكيف تؤثر الموقع والموارد والحدود على السياسة والعلاقات الدولية.",
+    "en": "The study of the relationship between geography and power, and how location, resources, and borders shape politics and international relations."
+   },
+   "levels": []
+  },
+  {
+   "slug": "economics",
+   "category": "humanities",
+   "categoryName": {
+    "ar": "العلوم الإنسانية",
+    "en": "Humanities"
+   },
+   "name": {
+    "ar": "علم الاقتصاد",
+    "en": "Economics"
+   },
+   "description": {
+    "ar": "دراسة كيفية استخدام الأفراد والمجتمعات للموارد المحدودة لتلبية احتياجاتهم ورغباتهم غير المحدودة، من خلال الإنتاج والتوزيع والاستهلاك.",
+    "en": "The study of how individuals and societies use limited resources to satisfy unlimited needs and wants through the production, distribution, and consumption of goods and services."
+   },
+   "levels": []
+  },
+  {
+   "slug": "linguistics",
+   "category": "humanities",
+   "categoryName": {
+    "ar": "العلوم الإنسانية",
+    "en": "Humanities"
+   },
+   "name": {
+    "ar": "علم اللغة",
+    "en": "Linguistics"
+   },
+   "description": {
+    "ar": "دراسة اللغة الإنسانية بوصفها نظامًا من الأصوات والمفردات والتراكيب والمعاني، وكيفية اكتسابها واستخدامها وتطورها.",
+    "en": "The scientific study of human language as a system of sounds, words, structures, and meanings, including how it is acquired, used, and changes over time."
+   },
+   "levels": []
+  },
+  {
+   "slug": "literature",
+   "category": "humanities",
+   "categoryName": {
+    "ar": "العلوم الإنسانية",
+    "en": "Humanities"
+   },
+   "name": {
+    "ar": "الأدب",
+    "en": "Literature"
+   },
+   "description": {
+    "ar": "الإبداع اللغوي الذي يعبّر عن التجربة الإنسانية والمشاعر والأفكار بأساليب فنية، كالشعر والرواية والمسرحية والمقالة، ويُعنى بدراسة هذه النصوص ونقدها.",
+    "en": "The artistic use of language to express human experience, emotions, and ideas through forms such as poetry, novels, drama, and essays, along with the study and criticism of these works."
+   },
+   "levels": []
+  }
+ ],
+ "picks": [
+  {
+   "id": "gr_2312458",
+   "title": "طبائع الاستبداد ومصارع الاستعباد",
+   "author": "Abd al-Rahman al-Kawakibi"
+  },
+  {
+   "id": "gr_6092250",
+   "title": "الإسلام بين الشرق والغرب",
+   "author": "Alija Izetbegović"
+  },
+  {
+   "id": "ia_20260502_20260502_1533",
+   "title": "الحضارة ـ نيال فرغسون",
+   "author": "نيال فرغسون"
+  },
+  {
+   "id": "gr_12588470",
+   "title": "سلام ما بعده سلام",
+   "author": "David Fromkin، أسعد كامل إلياس"
+  },
+  {
+   "id": "gr_17161225",
+   "title": "استعمار مصر",
+   "author": "Timothy Mitchell"
+  },
+  {
+   "id": "ia_said2603_gmail",
+   "title": "مالك بن نبي، شروط النهضة",
+   "author": "مالك بن نبي"
+  },
+  {
+   "id": "gr_6084077",
+   "title": "الاغتيال الاقتصادي للأمم",
+   "author": "John Perkins"
+  },
+  {
+   "id": "gr_236859053",
+   "title": "‎المتلذذون بالعلم سير ودرر",
+   "author": "راشد بن عبدالرحمن البداح"
+  },
+  {
+   "id": "gr_10762435",
+   "title": "العقلية الليبرالية في رصف العقل ووصف النقل",
+   "author": "عبدالعزيز مرزوق الطريفي"
+  },
+  {
+   "id": "gr_2905549",
+   "title": "ماذا خسر العالم بانحطاط المسلمين",
+   "author": "Abul Hasan Ali Nadwi"
+  },
+  {
+   "id": "gr_40630",
+   "title": "How Europe Underdeveloped Africa",
+   "author": "Walter Rodney"
+  },
+  {
+   "id": "gr_40672036",
+   "title": "Digital Minimalism",
+   "author": "Cal Newport"
+  },
+  {
+   "id": "gr_78130",
+   "title": "Killing Hope",
+   "author": "William Blum"
+  },
+  {
+   "id": "gr_9327135",
+   "title": "انتحار الغرب",
+   "author": "Richard Koch"
+  },
+  {
+   "id": "gr_7868957",
+   "title": "The Politics of Genocide",
+   "author": "Edward S. Herman"
+  },
+  {
+   "id": "gr_9475902",
+   "title": "لعبة الأمم",
+   "author": "Miles Copeland Jr."
+  },
+  {
+   "id": "gr_10910527",
+   "title": "أميركا والإبادات الثقافية",
+   "author": "منير العكش"
+  },
+  {
+   "id": "ia_mawtgharb",
+   "title": "موت الغرب - باتريك جيه بوكانن",
+   "author": "matnawi"
+  },
+  {
+   "id": "gr_16122558",
+   "title": "عقيدة الصدمة",
+   "author": "Naomi Klein"
+  },
+  {
+   "id": "gr_40746865",
+   "title": "المسلمون والحضارة الغربية",
+   "author": "سفر الحوالي"
+  },
+  {
+   "id": "gr_6929346",
+   "title": "لماذا تأخر المسلمون ولماذا تقدم غيرهم؟",
+   "author": "شكيب أرسلان"
+  },
+  {
+   "id": "al-ayyam-taha",
+   "title": "الأيام",
+   "author": "طه حسين"
+  },
+  {
+   "id": "cosmos-sagan",
+   "title": "Cosmos",
+   "author": "Carl Sagan"
+  },
+  {
+   "id": "darwish-mural",
+   "title": "جدارية",
+   "author": "محمود درويش"
+  },
+  {
+   "id": "granada-trilogy",
+   "title": "ثلاثية غرناطة",
+   "author": "رضوى عاشور"
+  },
+  {
+   "id": "hayy-ibn-yaqzan",
+   "title": "حي بن يقظان",
+   "author": "ابن طفيل"
+  },
+  {
+   "id": "letters-to-a-young-poet",
+   "title": "Letters to a Young Poet",
+   "author": "Rainer Maria Rilke"
+  },
+  {
+   "id": "muqaddimah-ibn-khaldun",
+   "title": "مقدمة ابن خلدون",
+   "author": "ابن خلدون"
+  },
+  {
+   "id": "risalat-al-ghufran",
+   "title": "رسالة الغفران",
+   "author": "أبو العلاء المعري"
+  },
+  {
+   "id": "thinking-fast-and-slow",
+   "title": "Thinking, Fast and Slow",
+   "author": "Daniel Kahneman"
+  }
+ ]
+}

@@ -57,6 +57,12 @@ On first load at an existing origin, validated legacy LocalStorage records migra
 - **Learning details** stores a personal purpose and an optional state. Neutral means unspecified, green book means currently learning, yellow flag means planned, silver check means completed, and red pause means deferred.
 - **Where am I?** frames active subjects and ancestors. Search by name, book title or author. Selecting a hidden match reveals it temporarily. Close the panel to return to the saved view.
 
+## Books from In Dawn
+
+Select a neuron and choose **Books from In Dawn · كتب من الفجر**. The panel opens the matching reading path from [In Dawn](https://indawn.org) with its levels, books and notes. **أضف** adds a book as a branch of the neuron. **أضف المستوى** adds a level branch with its books. Books already on the neuron or its levels are not duplicated. Search by science, title or author, or open the path on In Dawn.
+
+The paths ship inside the build in `src/indawn.json`, so the app never contacts In Dawn while running and the panel works offline. To refresh them run `npm run indawn`, review the diff and rebuild.
+
 ## Privacy and recovery
 
 Clearing site data, losing a browser profile, private browsing cleanup or storage eviction can remove the database, local snapshots and offline assets together. Never clear site data to troubleshoot. Keep independent exports.

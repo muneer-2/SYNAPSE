@@ -6,7 +6,8 @@
     "preview": "vite preview --host 127.0.0.1 --strictPort",
     "test": "npm run build && playwright test",
     "dev": "vite",
-    "build": "tsc && vite build && node scripts/shell.mjs"
+    "build": "tsc && vite build && node scripts/shell.mjs",
+    "indawn": "node scripts/indawn.mjs"
   },
   "type": "module",
   "dependencies": {
